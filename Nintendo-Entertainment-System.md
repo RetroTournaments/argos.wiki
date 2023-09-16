@@ -1,7 +1,7 @@
 # Nintendo Entertainment System
 
 ## Games
-* [[Super Mario Bros.|super-mario-bros]]
+* [[Super Mario Bros.]]
 
 ## Documentation
 * [NESDev Wiki](https://wiki.nesdev.org/w/index.php?title=Nesdev_Wiki)
